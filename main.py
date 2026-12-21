@@ -1,6 +1,6 @@
-a = 23 
-b = 2 
+class Student:
+	name = "roshni"
 
+s1 = Student()
 
-sum = a + b 
-print(sum)
+print(s1)
