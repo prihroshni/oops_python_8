@@ -1,9 +1,7 @@
-# oops_python_8
-# Object-oriented programming 
+cd oops_python_8
+git status
+git add .
+git commit -m "Add comment 3 Dec"
+git push 
 
-To map with real world scenerio we start using objects in code 
-this is called object oriented programming 
 
-# starting 
-
-# notes on available 
