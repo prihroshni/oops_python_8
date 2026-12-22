@@ -1,13 +1,44 @@
-class Cars:
-	color = "blue"
-	brand = "mercedes"
-	weight = 234 , "kg"
+class Student:
+	name = "roshni"
+	def __init__():
+		print("adding new std in database")
 
-	
-car1 = Cars()
-print(car1.color)
-print(car1.brand)
-print(car1.weight)
+
+
+s1 = Student()
+print(s1.name)
+
+
+10:000000 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# cars ______________________-------------------> 
+
+
+# class Cars:
+# 	color = "blue"
+# 	brand = "mercedes"
+# 	weight = 234 , "kg"
+
+
+# car1 = Cars()
+# print(car1.color)
+# print(car1.brand)
+# print(car1.weight)
 
 
 
