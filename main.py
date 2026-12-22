@@ -1,10 +1,21 @@
-class Student:
-	name = "roshni"
-	name2 = "zubair"
+class Cars:
+	color = "blue"
 
-s1 = Student()
-s2 = Student()
+car1 = Cars()
+print(car1.color)
 
-print(s1) 
-print(s1.name) 
-print(s2.name2)
+
+
+
+# basics -------------------------> 
+
+# class Student:
+# 	name = "roshni"
+# 	name2 = "zubair"
+
+# s1 = Student()
+# s2 = Student()
+
+# print(s1)   
+# print(s1.name) 
+# print(s2.name2)
