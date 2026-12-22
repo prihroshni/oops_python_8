@@ -1,8 +1,13 @@
 class Cars:
 	color = "blue"
+	brand = "mercedes"
+	weight = 234 , "kg"
 
+	
 car1 = Cars()
 print(car1.color)
+print(car1.brand)
+print(car1.weight)
 
 
 
