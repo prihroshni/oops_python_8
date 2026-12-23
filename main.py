@@ -1,17 +1,22 @@
-class Student:
-	name = "roshni"
-	def __init__():
-		print("adding new std in database")
+# class Student:
+# 	name = "roshni"
+# 	def __init__():
+# 		print("adding new std in database")
 
 
 
-s1 = Student()
-print(s1.name)
+# s1 = Student()
+# print(s1.name)
 
 
 
 
+class Cars:
+	color = "red"
 
+c1 = Cars
+print(c1)
+print(c1.color)
 
 
 
