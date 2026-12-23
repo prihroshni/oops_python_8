@@ -11,21 +11,6 @@
 
 
 
-class Cars:
-	color = "red"
-
-c1 = Cars
-print(c1)
-print(c1.color)
-
-
-
-
-
-
-
-
-
 
 
 # cars ______________________-------------------> 
