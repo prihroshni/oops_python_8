@@ -1,15 +1,17 @@
-# class Student:
-# 	name = "roshni"
-# 	def __init__():
-# 		print("adding new std in database")
+# constructor 
+class Student:                        
+	def __init__ (self , fullname):
+		self.name = fullname
+		print("adding new std in database")  
+
+# object 
+
+s1 = Student("roshni")    
+print(s1.name)    
 
 
-
-# s1 = Student()
-# print(s1.name)
-
-
-
+s2 = Student("zubair")
+print(s2.name)
 
 
 
@@ -32,16 +34,29 @@
 
 # basics -------------------------> 
 
-class Student:
-	name = "roshni"
-	name2 = "zubair"
+# class Student:
+# 	name = "roshni"
+# 	name2 = "zubair"
 
-s1 = Student()
-s2 = Student()
+# s1 = Student()
+# s2 = Student()
 
-print(s1)    # s1 object  
-print(s1.name)  #roshni
-print(s2.name2)    #zubair 
+# print(s1)    # s1 object  
+# print(s1.name)  #roshni
+# print(s2.name2)    #zubair 
+
+
+
+
+# class Std:
+#  	color = "green"
+
+# s1 = Std()
+# print(s1.color)
+
+
+
+
 
 
 
