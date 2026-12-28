@@ -32,13 +32,26 @@
 
 # basics -------------------------> 
 
-# class Student:
-# 	name = "roshni"
-# 	name2 = "zubair"
+class Student:
+	name = "roshni"
+	name2 = "zubair"
 
-# s1 = Student()
-# s2 = Student()
+s1 = Student()
+s2 = Student()
 
-# print(s1)   
-# print(s1.name) 
-# print(s2.name2)
+print(s1)    # s1 object  
+print(s1.name)  #roshni
+print(s2.name2)    #zubair 
+
+
+
+
+
+
+
+
+
+
+
+
+
