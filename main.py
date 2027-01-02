@@ -1,17 +1,17 @@
 # constructor 
-class Student:                        
-	def __init__ (self , fullname):
-		self.name = fullname
-		print("adding new std in database")  
+# class Student:                        
+# 	def __init__ (self , fullname):
+# 		self.name = fullname
+# 		print("adding new std in database")  
 
-# object 
+# # object 
 
-s1 = Student("roshni")    
-print(s1.name)    
+# s1 = Student("roshni")    
+# print(s1.name)    
 
 
-s2 = Student("zubair")
-print(s2.name)
+# s2 = Student("zubair")
+# print(s2.name)
 
 
 
