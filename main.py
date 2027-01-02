@@ -1,3 +1,9 @@
+
+
+# ------------------- init functions 
+
+
+
 # constructor 
 # class Student:                        
 # 	def __init__ (self , fullname):
